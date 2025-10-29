@@ -1,7 +1,8 @@
 # Página de Conhecimentos
-[Documentação Github](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
+📜 [Documentação Github](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
 
-### Git e Github
+
+### 📕 Git e Github
 
 | Comandos Básicos | Funções |
 |:--------:        |:-------:|
@@ -9,7 +10,8 @@
 |     2            |         |
 |     3            |         |
 
-### Linguagens em Estudo
+
+### 🖥️ Linguagens em Estudo
 
 | Linguagem | Nível       | Observação           |
 |:---:      |:---:        |:---:                 |
